@@ -1,0 +1,45 @@
+print f"The True Count is: {true_count}"
+ask if cards were dealt before your turn?
+	if yes?
+		ask for all cards at the same time separated by space
+		add cards to in_play cards list
+	if no?
+		continue on
+ask for dealer's first card
+	verify if card is in list of playing cards
+ask for player's first and second card
+	verify if card is in list of playing cards
+ask if dealer offering insurance?
+	if yes? 
+		compare true count and illustrious18 index
+			if true count is higher than index, print ('take INSURANCE offer')
+	no ? continue on
+
+compare dealer hand(1st card) and player hand(total of 1st and 2nd card)
+	compare true count and illustrious18 index
+		if true count is equalTo or higher than index
+			print('you should stand')
+		else:
+			print('you should Hit')
+
+ask for other cards if other players or if player hits
+	if no? continue on
+	if yes? ask for all cards at the same time separated by space
+		add cards to in play cards list
+
+ask for other dealer cards
+	add dealer cards to in play list
+		add all cards separated by space
+
+append in_play_list to discarded cards
+
+
+print discarded cards list
+print running count value
+
+ask if dealer shuffled
+	if 'y' :
+		run shuffle function
+		clear discarded cards and run program from beginning
+	if 'no' : continue program from the top
+
